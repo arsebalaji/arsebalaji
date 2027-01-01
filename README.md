@@ -1,19 +1,21 @@
 ## Hi there 👋
+## 👨‍💻 About Me
 
-<!--
-**arsebalaji/arsebalaji** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 I'm a BCA student passionate about software development, Artificial Intelligence, and building technology-driven solutions.
 
-Here are some ideas to get you started:
+🔭 Currently exploring and building projects in **AI Engineering, Full-Stack Development, and Agentic AI**.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🌱 Learning **Python, Machine Learning, Generative AI, LangChain, RAG, FastAPI, React, Supabase, and AI Automation**.
+
+🛠️ I enjoy experimenting with technologies, developing practical applications, and turning ideas into working projects.
+
+👯 Open to collaborating on **AI/ML projects, Full-Stack Applications, AI Agents, and Automation Systems**.
+
+💬 Interested in discussing **Python, JavaScript, SQL, APIs, Machine Learning, Computer Vision, and Agentic AI**.
+
+🎯 My goal is to become an **AI Engineer specializing in Agentic AI and intelligent automation**.
+
+⚡ I believe the best way to learn technology is to build, experiment, fail, and improve.
 
 
 <h3 align="left">AI & Automation:</h3>
